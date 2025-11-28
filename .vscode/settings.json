@@ -1,0 +1,8 @@
+{
+    "editor.defaultFormatter": "vscode.github",
+    "editor.formatOnSave": false,
+    "launch": {
+        "configurations": [],
+        "compounds": []
+    }
+}
